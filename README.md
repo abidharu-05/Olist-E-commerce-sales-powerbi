@@ -27,44 +27,44 @@ Power BI Desktop, DAX, Power Query, Data Modeling
 - Olist_Dashboard.pdf – Dashboard export
 - screenshots/ – Page previews
   
-  ## Dashboard Preview
+## Dashboard Preview
 
 ### Sales Overview
 
 
-![Sales Overview](screenshots/01-sales-overview.png)
+![Sales Overview](Screenshot%202026-12-20%20223207.png)
 
 
 
 ### Customer & Geography
 
 
-![Customer & Geography](screenshots/02-customer-geography.png)
+![Customer & Geography](Screenshot%202026-12-20%20223229.png)
 
 
 
 ### Products & Categories
 
 
-![Products & Categories](screenshots/03-products-categories.png)
+![Products & Categories](Screenshot%202026-12-20%20223253.png)
 
 
 
 ### Seller Performance
 
 
-![Seller Performance](screenshots/04-seller-performance.png)
+![Seller Performance](Screenshot%202026-12-20%20223314.png)
 
 
 
 ### Delivery Performance
 
 
-![Delivery Performance](screenshots/05-delivery-performance.png)
+![Delivery Performance](Screenshot%202026-12-20%20223331.png)
 
 
 
 ### Payments & Reviews
 
 
-![Payments & Reviews](screenshots/06-payments-reviews.png)
+![Payments & Reviews](Screenshot%202026-12-20%20223734.png)
